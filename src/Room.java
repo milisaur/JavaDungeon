@@ -39,4 +39,12 @@ public class Room {
         }
     }
 
+    void dragonAlarm() {
+        for (Creature creature : creatures) {
+            if (creature instanceof Dragon) {
+                ((Dragon) creature).breatheFire();
+            }
+        }
+    }
+
 }

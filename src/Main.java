@@ -4,10 +4,12 @@ public class Main {
         Room library = new Room("Bibliothek");
 
         Dragon fennix = new Dragon("Fennix", 100);
+        Dragon smaug = new Dragon("Smaug", 80);
         Creature grobnik = new Creature("Grobnik", 15);
 
         library.addCreature(fennix);
         library.addCreature(grobnik);
+        library.addCreature(smaug);
 
         System.out.println(library.getCreatureCount());
 
@@ -26,5 +28,11 @@ public class Main {
 
         Chest<Integer> coins = new Chest<>(42);
         System.out.println(coins.getItem());
+
+        Creature attacker = fennix;
+        attacker.attack(grobnik);
+        System.out.println(grobnik.health);
+
+        library.dragonAlarm();
     }
 }

@@ -9,8 +9,8 @@ public class Creature {
         this.health = maxHealth;
     }
 
-    void attack() {
-
+    void attack(Creature target) {
+        target.takeDamage(5);
     }
 
     void takeDamage(int damage) {
